@@ -1,0 +1,12 @@
+[Unit]
+Description=ERLC Voice CAD (Python)
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/erlc-cad-py
+ExecStart=/opt/erlc-cad-py/.venv/bin/python bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
